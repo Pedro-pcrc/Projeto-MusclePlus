@@ -21,7 +21,7 @@
 
  /* =======  ======= */
  .bolha {
-   position: absolute;
+   position: fixed;
    width: 550px;
    opacity: 0.6;
    z-index: -1;
@@ -348,5 +348,6 @@
      text-align: center;
    }
  }
+
 
  
